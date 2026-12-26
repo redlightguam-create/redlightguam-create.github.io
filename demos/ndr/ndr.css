@@ -1,0 +1,34 @@
+main { height: 100%; display: grid; grid-template-rows: auto auto minmax(0, 1fr) auto; }
+.controls { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; padding: 16px 18px; border-bottom: 1px solid var(--line); }
+.buttons { display: flex; flex-wrap: wrap; gap: 6px; }
+button { min-height: 34px; padding: 6px 12px; border: 1px solid var(--line); background: transparent; font-size: 12px; }
+button:hover:enabled { border-color: var(--paper); }
+#auto[aria-pressed="true"], form button { background: var(--red); border-color: var(--red); color: #11100e; font-weight: 600; }
+dl { display: flex; gap: 22px; margin: 0; }
+dl div { display: grid; }
+dt { color: var(--dim); font-size: 11px; }
+dd { margin: 0; font: 500 20px/1.1 var(--mono); font-variant-numeric: tabular-nums; }
+.explain { margin: 0; padding: 10px 18px; min-height: 41px; border-bottom: 1px solid var(--line); color: var(--dim); }
+.panes { display: grid; grid-template-columns: 1.1fr 1.1fr 1fr; min-height: 0; }
+.pane { display: grid; grid-template-rows: auto minmax(0, 1fr); min-width: 0; min-height: 0; border-right: 1px solid var(--line); }
+.pane:last-child { border: 0; }
+h2 { margin: 0; padding: 12px 18px 8px; font-size: 12px; font-weight: 600; }
+ol, pre { margin: 0; padding: 0 18px 14px; overflow: auto; font: 11.5px/1.6 var(--mono); }
+ol { list-style: none; }
+#raw li { padding: 7px 0; border-bottom: 1px solid var(--line); color: var(--dim); overflow-wrap: anywhere; }
+#raw b { color: var(--paper); font-weight: 500; }
+#out button { width: 100%; display: grid; grid-template-columns: 44px 1fr; gap: 10px; padding: 8px 6px; border: 0; border-bottom: 1px solid var(--line); text-align: left; font: inherit; }
+#out button span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#out button[aria-current="true"] { background: var(--paper); color: var(--ink); }
+#out .error { padding: 8px 6px; border-bottom: 1px solid var(--line); color: #ff8b79; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+form { padding: 12px 18px 14px; border-top: 1px solid var(--line); }
+label { display: block; margin-bottom: 6px; font-size: 12px; font-weight: 600; }
+form div { display: flex; gap: 6px; }
+input { flex: 1; min-width: 0; padding: 8px 10px; border: 1px solid var(--line); background: var(--ink-2); font: 11.5px var(--mono); }
+@media (max-width: 760px) {
+  main { height: auto; }
+  .panes { grid-template-columns: 1fr; }
+  .pane { border-right: 0; border-bottom: 1px solid var(--line); }
+  ol, pre { max-height: 230px; }
+}

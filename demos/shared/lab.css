@@ -1,0 +1,23 @@
+:root {
+  color-scheme: dark;
+  --ink: #11100e;
+  --ink-2: #1b1917;
+  --paper: #e8e5dc;
+  --red: #ef3b24;
+  --line: rgba(232, 229, 220, 0.18);
+  --dim: rgba(232, 229, 220, 0.62);
+  --mono: "DM Mono", ui-monospace, Consolas, monospace;
+  --sans: "Manrope", Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body { margin: 0; background: var(--ink); color: var(--paper); font: 13px/1.55 var(--sans); }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+button:disabled { opacity: 0.4; cursor: default; }
+:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+.boot { position: fixed; inset: 0; z-index: 5; display: grid; place-content: center; gap: 10px; padding: 24px; background: var(--ink); text-align: center; }
+.boot strong { font-size: 22px; font-weight: 500; letter-spacing: -0.03em; }
+.boot p { max-width: 340px; margin: 0; color: var(--dim); }
+.boot[hidden] { display: none; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }

@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A luxury interactive lab archive by redlightguam-create."
+    />
+    <title>REDLIGHT / LABS</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1 1'%3E%3Cpath fill='%23ef3b24' d='M0 0h1v1H0z'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=7edaa30d35" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+    <div class="cursor-light" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Redlight Labs home">
+        <span>REDLIGHT</span>
+        <span class="wordmark-sub">LABS / 001</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#archive">Archive</a>
+        <a href="#manifesto">Method</a>
+        <a href="https://github.com/redlightguam-create" target="_blank" rel="noreferrer">
+          GitHub <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+      <button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-kicker reveal">
+          <span>Independent systems laboratory</span>
+          <span>Guam / 2026</span>
+        </div>
+        <h1 id="hero-title" class="hero-title reveal">
+          <span>THE WORK</span>
+          <span class="italic">BEHIND</span>
+          <span>THE SYSTEM.</span>
+        </h1>
+        <div class="hero-footer reveal">
+          <p>
+            A living archive of applications, infrastructure, and experiments built
+            with obsession.
+          </p>
+          <a class="round-link" href="#archive">
+            <span>Enter<br />archive</span>
+            <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="statement" id="manifesto" aria-label="Manifesto">
+        <p class="statement-index">01 / METHOD</p>
+        <p class="statement-copy">
+          I don't build interfaces.<br />
+          I build <em>operating systems</em><br />
+          for the work that matters.
+        </p>
+        <div class="statement-aside">
+          <span class="pulse-dot"></span>
+          <p>Building in public and in private.</p>
+        </div>
+      </section>
+
+      <section class="archive" id="archive" aria-labelledby="archive-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Selected work / 2025—26</p>
+            <h2 id="archive-title">THE LAB<br />ARCHIVE</h2>
+          </div>
+          <p class="section-note">
+            Projects marked “Runs here” are the real code, running in your browser.
+            Open one and use it, or run several side by side.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter projects">
+          <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">All <sup></sup></button>
+          <button class="filter" type="button" data-filter="run" aria-pressed="false">Run it <sup></sup></button>
+          <button class="filter" type="button" data-filter="lab" aria-pressed="false">In lab <sup></sup></button>
+          <button class="boot-button" type="button">Open lab machine</button>
+        </div>
+
+        <div class="project-grid" id="project-grid"></div>
+      </section>
+
+      <section class="capabilities" aria-labelledby="capabilities-title">
+        <div class="capabilities-intro">
+          <p class="eyebrow">Capabilities / 02</p>
+          <h2 id="capabilities-title">FROM SIGNAL<br />TO <em>SYSTEM.</em></h2>
+        </div>
+        <div class="capability-list">
+          <div><span>01</span><p>Full-stack product design</p></div>
+          <div><span>02</span><p>Applied AI & local models</p></div>
+          <div><span>03</span><p>Network & data tooling</p></div>
+          <div><span>04</span><p>CRM & automation systems</p></div>
+          <div><span>05</span><p>Cloud & infrastructure</p></div>
+        </div>
+      </section>
+
+      <section class="contact" aria-labelledby="contact-title">
+        <p class="eyebrow">Available for serious work</p>
+        <h2 id="contact-title">BUILD THE<br /><em>IMPOSSIBLE.</em></h2>
+        <a href="https://github.com/redlightguam-create" target="_blank" rel="noreferrer">
+          View GitHub <span aria-hidden="true">↗</span>
+        </a>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 REDLIGHT LABS</p>
+      <p>Guam / Available worldwide</p>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+
+    <div class="update-notice" role="status" hidden>
+      These projects were just updated. <button type="button">Reload</button>
+    </div>
+    <div class="machine" role="dialog" aria-modal="true" aria-label="Lab machine" hidden>
+      <header class="machine-bar">
+        <span>Redlight lab machine</span>
+        <button class="machine-exit" type="button">Back to site</button>
+      </header>
+      <div class="desktop">
+        <p class="desktop-hint">Choose an app from the bar below.</p>
+      </div>
+      <nav class="taskbar" aria-label="Apps"></nav>
+    </div>
+    <div class="mobile-nav" aria-hidden="true">
+      <a href="#archive">Archive</a>
+      <a href="#manifesto">Method</a>
+      <a href="https://github.com/redlightguam-create" target="_blank" rel="noreferrer">GitHub ↗</a>
+    </div>
+
+    <script src="script.js?v=9189558a36"></script>
+  </body>
+</html>

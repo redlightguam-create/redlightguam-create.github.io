@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <title>Local Study AI demo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../shared/lab.css?v=b431577c85" />
+  <link rel="stylesheet" href="study.css?v=98facaf910" />
+</head>
+<body>
+  <div class="boot" id="boot" role="status"><strong>Starting Python</strong><p>The first launch downloads the runtime. After that it is cached.</p></div>
+  <main>
+    <p class="notice">The quiz engine, scoring and note indexing are the real Python. The local AI model can't run in a browser, so prepared questions and quotes from the notes stand in for it.</p>
+    <div class="screen" id="screen" role="log" aria-label="StudyAI terminal" tabindex="0"></div>
+    <div class="quick" id="quick" aria-label="Suggested commands"></div>
+    <form id="form">
+      <label for="line">You:</label>
+      <input id="line" autocomplete="off" spellcheck="false" placeholder="Ask about the notes, or type /quiz" />
+      <button type="submit">Send</button>
+    </form>
+  </main>
+  <script src="study.js?v=aaeb53b5ba"></script>
+</body>
+</html>

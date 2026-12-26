@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../shared/lab.css?v=b431577c85" />
+  <title>Wireshark Parser demo</title>
+  <link rel="stylesheet" href="wireshark.css?v=5a3a53ed3d" />
+</head>
+<body>
+  <div class="boot" id="boot" role="status"><strong>Starting Python</strong><p>The first launch downloads the runtime. After that it is cached.</p></div>
+  <main>
+    <section class="controls" aria-label="Choose traffic">
+      <div class="buttons" id="scenarios">
+        <button type="button" data-scenario="browsing">Everyday browsing</button>
+        <button type="button" data-scenario="dns">Suspicious DNS</button>
+        <button type="button" data-scenario="flood">Packet flood</button>
+        <label class="file">Open your own capture<input id="file" type="file" accept=".pcap,.pcapng,.cap" /></label>
+      </div>
+      <label class="count">Packets <select id="count"><option>50</option><option selected>100</option><option>250</option></select></label>
+    </section>
+    <p class="explain" id="explain" role="status">Pick some traffic to analyze.</p>
+    <section class="panes">
+      <div class="pane">
+        <h2>Captured packets</h2>
+        <div class="scroll" tabindex="0" role="region" aria-label="Captured packets">
+          <table><thead><tr><th>#</th><th>Source</th><th>Destination</th><th>Protocol</th></tr></thead><tbody id="packets"></tbody></table>
+        </div>
+      </div>
+      <div class="pane"><h2>Analyzer report</h2><pre id="report" tabindex="0"></pre></div>
+    </section>
+  </main>
+  <script src="wireshark.js?v=2117e7be45"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <title>NDR pipeline demo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../shared/lab.css?v=b431577c85" />
+  <link rel="stylesheet" href="ndr.css?v=fa9fea658a" />
+</head>
+<body>
+  <div class="boot" id="boot" role="status"><strong>Starting Python</strong><p>The first launch downloads the runtime. After that it is cached.</p></div>
+  <main>
+    <section class="controls" aria-label="Generate traffic">
+      <div class="buttons">
+        <button type="button" data-send="site">Open a website</button>
+        <button type="button" data-send="lookup">Failed DNS lookup</button>
+        <button type="button" data-send="ssh">SSH session</button>
+        <button type="button" data-send="badport">Impossible port</button>
+        <button type="button" data-send="garbage">Corrupt line</button>
+        <button type="button" data-send="partial">Half-written line</button>
+        <button type="button" data-send="rotate">Rotate the log</button>
+        <button type="button" id="auto" aria-pressed="false">Live traffic: off</button>
+      </div>
+      <dl>
+        <div><dt>Lines written</dt><dd id="written">0</dd></div>
+        <div><dt>Events out</dt><dd id="events">0</dd></div>
+        <div><dt>Rejected</dt><dd id="rejected">0</dd></div>
+      </dl>
+    </section>
+    <p class="explain" id="explain" role="status">Generate some traffic. Each button writes to a Zeek log, and the Python service picks it up.</p>
+    <section class="panes">
+      <div class="pane"><h2>Zeek logs in</h2><ol id="raw" tabindex="0" aria-label="Raw log lines"></ol></div>
+      <div class="pane"><h2>Normalized events out</h2><ol id="out" tabindex="0" aria-label="Events"></ol></div>
+      <div class="pane inspect"><h2>Inspector</h2><pre id="inspect" tabindex="0">Select an event to read it.</pre></div>
+    </section>
+    <form id="custom">
+      <label for="line">Write your own conn.log record</label>
+      <div><input id="line" spellcheck="false" autocomplete="off" /><button type="submit">Send</button></div>
+    </form>
+  </main>
+  <script src="ndr.js?v=08be027cb6"></script>
+</body>
+</html>
